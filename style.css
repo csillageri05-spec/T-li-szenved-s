@@ -1,0 +1,54 @@
+*{
+    box-sizing: border-box;   
+}
+body{
+    background-image: url(kepek/hatter.jpg);
+}
+main{
+    background-color: whitesmoke;
+    display: grid;
+    grid-template-columns: 1fr 5fr 3fr;
+    grid-template-areas: 
+    "H H H"
+    "N Ar As"
+    "F F F";
+    width: 80%;
+    margin: auto;
+}
+header{
+    padding-left: 50px;
+    grid-area: H;
+    text-align: center;
+    background-image: url(kepek/fejlec.jpg);
+}
+nav{
+
+    grid-area: N;
+}
+aside{
+    grid-area: As;
+}
+article{
+    grid-area: Ar;
+    text-align: center;
+}
+footer{
+    background-color: cornflowerblue;
+    grid-area: F;
+    text-align: center;
+}
+@media screen and (max-width: 850px) {
+    main{
+    display: grid;
+    grid-template-columns: 3fr;
+    gap: 10px;
+    grid-template-areas: 
+    "H"
+    "N" 
+    "Ar" 
+    "As"
+    "F";
+    max-width: 1000px;
+    width: 100%;
+}
+}
